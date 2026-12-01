@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Selection of contacts (javascript.js: contactfacetednav.contacts, select all, batch buttons).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open the faceted directory with the actions
 Test Teardown  Close all browsers

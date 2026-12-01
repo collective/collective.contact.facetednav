@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation  Deletion of contacts: "Delete selected contacts" batch action (delete_selection)
 ...            and per-contact delete link (overlay / modal).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open the persons with the actions
 Test Teardown  Close all browsers

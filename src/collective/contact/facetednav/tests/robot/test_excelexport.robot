@@ -3,7 +3,7 @@ Documentation  "Excel export" batch action (registered when collective.excelexpo
 ...            of collective.documentgenerator): contactfacetednav.excel_export posts the selected uids to the
 ...            collective.excelexport search export. The answer is a file download (nothing to see in the page):
 ...            the scenario checks the form the browser posts.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

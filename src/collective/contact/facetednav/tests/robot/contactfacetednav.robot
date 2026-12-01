@@ -1,10 +1,9 @@
 *** Settings ***
-Documentation  collective.contact.facetednav keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.0 syntax (shared with the Plone 4.3 environment).
+Documentation  collective.contact.facetednav keywords, built on the ui_plone6.robot keywords.
 ...            Fixture: collective.contact.core test data; mydirectory is a faceted navigation
 ...            (tests/contacts-faceted.xml: text search "texte", radio "type", default organization).
 ...            Selectors: this package (query.pt, preview-*.pt, actions/*.pt) and eea.facetednavigation widgets.
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 
 
 *** Variables ***

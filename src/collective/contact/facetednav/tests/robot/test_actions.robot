@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  "Enable actions" / "Disable actions" items of the Actions menu (subtyper, actions.xml).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

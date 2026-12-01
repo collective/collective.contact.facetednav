@@ -2,7 +2,7 @@
 Documentation  "Create ..." links of the faceted-add zone (preview-items.pt), shown to the users who may add content.
 ...            The links carry the searched text for the add form, but Plone ignores form values sent by GET
 ...            (MIGRATION.md, Known issues): the scenarios don't check a prefilled value.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

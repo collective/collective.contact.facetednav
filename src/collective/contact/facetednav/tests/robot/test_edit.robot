@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Per-contact edit link: edit form in an overlay (Plone 4) / modal (Plone 6), results refreshed on save.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  contactfacetednav.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers
